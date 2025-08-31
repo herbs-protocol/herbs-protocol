@@ -1,5 +1,5 @@
 <template>
-    <div class="container-fluid mt-2">
+    <div class="container-fluid mt-2 mb-5">
         <div class="row mt-3">
             <div class="col">
                 <div id="shop-header">
@@ -16,6 +16,7 @@
             <div class="col">
                 <div v-for="(herb, idx) in herbs" :key="idx">
                     <herb
+                        :idx="idx + 1"
                         :pic="herb.pic"
                         :herb="herb.herb"
                         :quantity="herb.quantity"

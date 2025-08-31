@@ -58,5 +58,77 @@
         "herb": "Градински чай (салвия)",
         "quantity": "50 гр.",
         "price": "3.00"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Глухарче – стрък",
+        "quantity": "50 гр.",
+        "price": "3.00"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Дребноцветна върбовка",
+        "quantity": "50 гр.",
+        "price": "3.00"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Еньовче (жълто)",
+        "quantity": "50 гр.",
+        "price": "3.00"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Жълт кантарион",
+        "quantity": "50 гр.",
+        "price": "3.50"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Живовляк (теснолист)",
+        "quantity": "50 гр.",
+        "price": "3.00"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Златна пръчица – стрък",
+        "quantity": "50 гр.",
+        "price": "3.50"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Коприва – листа",
+        "quantity": "50 гр.",
+        "price": "3.00"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Каркаде",
+        "quantity": "20 филтърни торбички",
+        "price": "3.00"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Лайка",
+        "quantity": "40 гр.",
+        "price": "4.00"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Лавандула (обикновена)",
+        "quantity": "50 гр.",
+        "price": "3.00"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Лавандула (френска)",
+        "quantity": "50 гр.",
+        "price": "15.00"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Лен – семена",
+        "quantity": "50 гр.",
+        "price": "3.00"
     }
 ]
