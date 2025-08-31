@@ -130,5 +130,149 @@
         "herb": "Лен – семена",
         "quantity": "50 гр.",
         "price": "3.00"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Липа",
+        "quantity": "40 гр.",
+        "price": "4.00"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Маточина",
+        "quantity": "50 гр.",
+        "price": "3.50"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Мащерка",
+        "quantity": "50 гр.",
+        "price": "3.00"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Мента",
+        "quantity": "50 гр.",
+        "price": "4.00"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Мурсалски чай",
+        "quantity": "25 гр.",
+        "price": "3.00"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Невен",
+        "quantity": "50 гр.",
+        "price": "3.50"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Овчарска торбичка",
+        "quantity": "50 гр.",
+        "price": "3.00"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Полски хвощ",
+        "quantity": "50 гр.",
+        "price": "3.00"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Репей – корени",
+        "quantity": "40 гр.",
+        "price": "3.00"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Розмарин",
+        "quantity": "30 гр.",
+        "price": "3.00"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Синап – семена",
+        "quantity": "50 гр.",
+        "price": "2.00"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Смрадлика",
+        "quantity": "50 гр.",
+        "price": "3.00"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Слез – листа",
+        "quantity": "50 гр.",
+        "price": "3.50"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Слез – цветове,",
+        "quantity": "50 гр.",
+        "price": "5.00"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Царевична коса",
+        "quantity": "50 гр.",
+        "price": "3.00"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Цариче",
+        "quantity": "50 гр.",
+        "price": "4.00"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Шипка – плодове",
+        "quantity": "40 гр.",
+        "price": "4.00"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Билкова смес маточина + френска лавандула",
+        "quantity": "50 гр.",
+        "price": "9.50"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Билкова смес градински чай (салвия) + френска лавандула",
+        "quantity": "50 гр.",
+        "price": "9.50"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Хранителна добавка Mosiac Plus",
+        "quantity": "30 капсули",
+        "price": "60.00"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Хранителна добавка Keriba Duo",
+        "quantity": "60 капсули",
+        "price": "60.00"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Жасмин цвят",
+        "quantity": "50 гр.",
+        "price": "6.00"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Лепка (бяло Еньовче) стрък",
+        "quantity": "30 гр.",
+        "price": "2.50"
+    },
+    {
+        "pic": "bilka-mursalski-chai.jpg",
+        "herb": "Сок от нар GRANATUM",
+        "quantity": "750 мл.",
+        "price": "18.00"
     }
 ]
